@@ -1,0 +1,1496 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LFB Quartz｜石英石材料展示與詢價</title>
+  <meta
+    name="description"
+    content="LFB Quartz 石英石材料展示與詢價網站，提供石英石花色、規格、加工服務與特殊 DIGITAL QUARTZ 產品介紹。"
+  />
+  <style>
+    :root {
+      --bg: #f5f5f5;
+      --white: #ffffff;
+      --black: #111111;
+      --gray-900: #1b1b1b;
+      --gray-700: #4e4e4e;
+      --gray-500: #8b8b8b;
+      --gray-300: #d8d8d8;
+      --gray-200: #e8e8e8;
+      --gray-100: #f7f7f7;
+      --accent: #222;
+      --radius-xl: 24px;
+      --radius-lg: 18px;
+      --radius-md: 12px;
+      --shadow: 0 18px 50px rgba(0, 0, 0, 0.08);
+      --container: 1240px;
+      --section-space: 110px;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang TC",
+        "Noto Sans TC", "Microsoft JhengHei", sans-serif;
+      background: var(--bg);
+      color: var(--gray-900);
+      line-height: 1.65;
+    }
+
+    img {
+      max-width: 100%;
+      display: block;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .container {
+      width: min(100% - 32px, var(--container));
+      margin: 0 auto;
+    }
+
+    .section {
+      padding: var(--section-space) 0;
+    }
+
+    .section-head {
+      max-width: 760px;
+      margin-bottom: 34px;
+    }
+
+    .eyebrow {
+      display: inline-block;
+      font-size: 13px;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--gray-500);
+      margin-bottom: 10px;
+    }
+
+    h1, h2, h3, h4, p {
+      margin: 0;
+    }
+
+    h1 {
+      font-size: clamp(34px, 6vw, 64px);
+      line-height: 1.05;
+      letter-spacing: -0.03em;
+    }
+
+    h2 {
+      font-size: clamp(26px, 4vw, 42px);
+      line-height: 1.15;
+      letter-spacing: -0.02em;
+      margin-bottom: 12px;
+    }
+
+    h3 {
+      font-size: 22px;
+      line-height: 1.25;
+      margin-bottom: 8px;
+    }
+
+    p.lead {
+      font-size: 18px;
+      color: var(--gray-700);
+    }
+
+    p.sub {
+      color: var(--gray-700);
+    }
+
+    .btn-row {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-top: 26px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 50px;
+      padding: 0 22px;
+      border-radius: 999px;
+      border: 1px solid var(--gray-300);
+      background: var(--white);
+      color: var(--black);
+      font-weight: 600;
+      transition: 0.2s ease;
+      cursor: pointer;
+    }
+
+    .btn:hover {
+      transform: translateY(-1px);
+      box-shadow: var(--shadow);
+    }
+
+    .btn.primary {
+      background: var(--black);
+      color: var(--white);
+      border-color: var(--black);
+    }
+
+    .btn.ghost {
+      background: transparent;
+    }
+
+    header.site-header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      backdrop-filter: blur(14px);
+      background: rgba(245, 245, 245, 0.75);
+      border-bottom: 1px solid rgba(0,0,0,0.06);
+    }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      min-height: 70px;
+    }
+
+    .brand {
+      font-size: 20px;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+    }
+
+    .nav {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+      flex-wrap: wrap;
+    }
+
+    .nav a {
+      font-size: 14px;
+      color: var(--gray-700);
+    }
+
+    .hero {
+      padding: 54px 0 64px;
+      background:
+        radial-gradient(circle at 20% 20%, rgba(255,255,255,0.9), transparent 35%),
+        linear-gradient(180deg, #f9f9f9 0%, #f1f1f1 100%);
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.05fr 1fr;
+      gap: 34px;
+      align-items: center;
+    }
+
+    .hero-copy {
+      padding-right: 12px;
+    }
+
+    .hero-card {
+      position: relative;
+      min-height: 640px;
+      border-radius: 34px;
+      overflow: hidden;
+      background: #eaeaea;
+      box-shadow: var(--shadow);
+      isolation: isolate;
+    }
+
+    .hero-scene {
+      position: absolute;
+      inset: 0;
+      background-size: cover;
+      background-position: center;
+      filter: saturate(1.02) contrast(1.02);
+      transition: 0.4s ease;
+      transform: scale(1.02);
+    }
+
+    .hero-overlay {
+      position: absolute;
+      inset: 0;
+      background:
+        linear-gradient(180deg, rgba(255,255,255,0.08) 0%, rgba(0,0,0,0.18) 100%),
+        linear-gradient(90deg, rgba(255,255,255,0.15) 0%, transparent 28%, transparent 72%, rgba(0,0,0,0.06) 100%);
+      z-index: 1;
+    }
+
+    .slab-wrap {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      z-index: 2;
+      pointer-events: none;
+      perspective: 1600px;
+    }
+
+    .slab {
+      width: min(78%, 480px);
+      aspect-ratio: 3 / 4.5;
+      border-radius: 14px;
+      position: relative;
+      transform: rotateY(-18deg) rotateX(5deg);
+      transform-style: preserve-3d;
+      box-shadow:
+        0 35px 60px rgba(0,0,0,0.22),
+        0 0 0 1px rgba(255,255,255,0.35) inset;
+      transition: 0.45s ease;
+      overflow: hidden;
+      background-size: cover;
+      background-position: center;
+    }
+
+    .slab::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background:
+        linear-gradient(105deg, rgba(255,255,255,0.55) 0%, rgba(255,255,255,0.06) 22%, transparent 45%, rgba(0,0,0,0.04) 100%);
+      mix-blend-mode: screen;
+      pointer-events: none;
+    }
+
+    .slab::after {
+      content: "";
+      position: absolute;
+      top: 0;
+      right: -18px;
+      width: 18px;
+      height: 100%;
+      background: linear-gradient(180deg, #d3d3d3 0%, #bdbdbd 100%);
+      transform: rotateY(90deg);
+      transform-origin: left center;
+      box-shadow: inset 0 0 0 1px rgba(255,255,255,0.4);
+    }
+
+    .hero-info {
+      position: absolute;
+      left: 24px;
+      right: 24px;
+      bottom: 20px;
+      z-index: 3;
+      display: grid;
+      gap: 14px;
+    }
+
+    .hero-info-card {
+      background: rgba(255,255,255,0.88);
+      backdrop-filter: blur(10px);
+      border-radius: 18px;
+      padding: 18px;
+      box-shadow: 0 8px 24px rgba(0,0,0,0.08);
+    }
+
+    .meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 12px;
+    }
+
+    .chip {
+      padding: 8px 12px;
+      border-radius: 999px;
+      background: var(--gray-100);
+      border: 1px solid var(--gray-200);
+      font-size: 13px;
+      color: var(--gray-700);
+    }
+
+    .color-switcher {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .swatch {
+      border: 0;
+      padding: 0;
+      width: 52px;
+      height: 52px;
+      border-radius: 14px;
+      overflow: hidden;
+      cursor: pointer;
+      box-shadow: 0 4px 14px rgba(0,0,0,0.08);
+      outline: 2px solid transparent;
+      outline-offset: 2px;
+      background-size: cover;
+      background-position: center;
+    }
+
+    .swatch.active {
+      outline-color: var(--black);
+    }
+
+    .stats {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 14px;
+      margin-top: 26px;
+    }
+
+    .stat-card,
+    .card,
+    .feature-card,
+    .faq-item,
+    .contact-card,
+    .form-card,
+    .gallery-card,
+    .process-card {
+      background: var(--white);
+      border: 1px solid rgba(0,0,0,0.06);
+      border-radius: var(--radius-lg);
+      box-shadow: 0 12px 35px rgba(0,0,0,0.04);
+    }
+
+    .stat-card {
+      padding: 18px;
+    }
+
+    .stat-num {
+      font-size: 26px;
+      font-weight: 700;
+      line-height: 1;
+      margin-bottom: 8px;
+    }
+
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+    }
+
+    .grid-4 {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 18px;
+    }
+
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 22px;
+    }
+
+    .card {
+      padding: 26px;
+    }
+
+    .feature-icon {
+      width: 52px;
+      height: 52px;
+      border-radius: 16px;
+      background: linear-gradient(180deg, #f9f9f9, #ececec);
+      display: grid;
+      place-items: center;
+      font-size: 24px;
+      margin-bottom: 16px;
+    }
+
+    .spec-list,
+    .service-list,
+    .faq-list,
+    .contact-list {
+      display: grid;
+      gap: 12px;
+    }
+
+    .line-item {
+      display: flex;
+      justify-content: space-between;
+      gap: 18px;
+      padding: 12px 0;
+      border-bottom: 1px solid var(--gray-200);
+    }
+
+    .line-item:last-child {
+      border-bottom: 0;
+    }
+
+    .gallery-toolbar {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-bottom: 22px;
+    }
+
+    .filter-btn {
+      min-height: 42px;
+      padding: 0 16px;
+      border-radius: 999px;
+      border: 1px solid var(--gray-300);
+      background: var(--white);
+      cursor: pointer;
+      font-weight: 600;
+    }
+
+    .filter-btn.active {
+      background: var(--black);
+      color: var(--white);
+      border-color: var(--black);
+    }
+
+    .gallery-card {
+      overflow: hidden;
+    }
+
+    .gallery-thumb {
+      aspect-ratio: 4 / 3;
+      background-size: cover;
+      background-position: center;
+      cursor: pointer;
+    }
+
+    .gallery-body {
+      padding: 18px;
+    }
+
+    .gallery-actions {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-top: 14px;
+    }
+
+    .mini-btn {
+      min-height: 38px;
+      padding: 0 14px;
+      border-radius: 999px;
+      border: 1px solid var(--gray-300);
+      background: transparent;
+      cursor: pointer;
+      font-weight: 600;
+    }
+
+    .scene-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 18px;
+    }
+
+    .scene-card {
+      position: relative;
+      border-radius: 22px;
+      overflow: hidden;
+      min-height: 280px;
+      background: #ddd;
+      box-shadow: var(--shadow);
+    }
+
+    .scene-bg {
+      position: absolute;
+      inset: 0;
+      background-size: cover;
+      background-position: center;
+      transition: 0.35s ease;
+      transform: scale(1.03);
+    }
+
+    .scene-card::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(180deg, rgba(0,0,0,0.03), rgba(0,0,0,0.55));
+    }
+
+    .scene-label {
+      position: absolute;
+      left: 18px;
+      bottom: 16px;
+      z-index: 1;
+      color: var(--white);
+      font-size: 18px;
+      font-weight: 700;
+    }
+
+    .process-grid {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 16px;
+    }
+
+    .process-card {
+      padding: 24px 18px;
+    }
+
+    .process-step {
+      width: 38px;
+      height: 38px;
+      border-radius: 999px;
+      background: var(--black);
+      color: var(--white);
+      display: grid;
+      place-items: center;
+      font-weight: 700;
+      margin-bottom: 16px;
+    }
+
+    .faq-wrap {
+      display: grid;
+      gap: 14px;
+    }
+
+    .faq-item {
+      padding: 18px 20px;
+    }
+
+    .faq-q {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 18px;
+      cursor: pointer;
+      font-weight: 700;
+    }
+
+    .faq-a {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.28s ease;
+      color: var(--gray-700);
+    }
+
+    .faq-item.active .faq-a {
+      max-height: 220px;
+      margin-top: 12px;
+    }
+
+    .form-grid {
+      display: grid;
+      grid-template-columns: 1.05fr 0.95fr;
+      gap: 22px;
+      align-items: start;
+    }
+
+    .form-card {
+      padding: 26px;
+    }
+
+    .field-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 14px;
+    }
+
+    .field {
+      display: grid;
+      gap: 8px;
+      margin-bottom: 14px;
+    }
+
+    .field.full {
+      grid-column: 1 / -1;
+    }
+
+    label {
+      font-size: 14px;
+      font-weight: 600;
+    }
+
+    input,
+    select,
+    textarea {
+      width: 100%;
+      min-height: 48px;
+      border-radius: 12px;
+      border: 1px solid var(--gray-300);
+      padding: 12px 14px;
+      font: inherit;
+      background: var(--white);
+      outline: none;
+    }
+
+    textarea {
+      min-height: 140px;
+      resize: vertical;
+    }
+
+    input:focus,
+    select:focus,
+    textarea:focus {
+      border-color: var(--black);
+      box-shadow: 0 0 0 4px rgba(0,0,0,0.06);
+    }
+
+    .contact-card {
+      padding: 26px;
+      height: 100%;
+    }
+
+    .contact-list div {
+      padding-bottom: 12px;
+      border-bottom: 1px solid var(--gray-200);
+    }
+
+    .contact-list div:last-child {
+      border-bottom: 0;
+      padding-bottom: 0;
+    }
+
+    footer {
+      padding: 36px 0 60px;
+      color: var(--gray-500);
+      font-size: 14px;
+    }
+
+    .lightbox {
+      position: fixed;
+      inset: 0;
+      background: rgba(0,0,0,0.82);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      z-index: 999;
+      padding: 24px;
+    }
+
+    .lightbox.active {
+      display: flex;
+    }
+
+    .lightbox img {
+      width: min(100%, 1080px);
+      max-height: 88vh;
+      object-fit: contain;
+      border-radius: 18px;
+      box-shadow: 0 20px 60px rgba(0,0,0,0.35);
+    }
+
+    .lightbox-close {
+      position: absolute;
+      top: 18px;
+      right: 18px;
+      width: 48px;
+      height: 48px;
+      border-radius: 999px;
+      border: 0;
+      font-size: 28px;
+      cursor: pointer;
+      background: rgba(255,255,255,0.12);
+      color: #fff;
+    }
+
+    .notice {
+      font-size: 13px;
+      color: var(--gray-500);
+      margin-top: 10px;
+    }
+
+    @media (max-width: 1080px) {
+      .hero-grid,
+      .form-grid,
+      .grid-2 {
+        grid-template-columns: 1fr;
+      }
+
+      .grid-3 {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .grid-4,
+      .scene-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .process-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .hero-card {
+        min-height: 560px;
+      }
+    }
+
+    @media (max-width: 720px) {
+      :root {
+        --section-space: 80px;
+      }
+
+      .nav {
+        display: none;
+      }
+
+      .grid-3,
+      .grid-4,
+      .scene-grid,
+      .process-grid,
+      .stats,
+      .field-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .hero-card {
+        min-height: 520px;
+        border-radius: 26px;
+      }
+
+      .hero-info {
+        left: 14px;
+        right: 14px;
+        bottom: 14px;
+      }
+
+      .hero-info-card {
+        padding: 14px;
+      }
+
+      .slab {
+        width: min(82%, 360px);
+      }
+
+      .card,
+      .form-card,
+      .contact-card {
+        padding: 20px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#" class="brand">LFB Quartz</a>
+      <nav class="nav">
+        <a href="#about">品牌介紹</a>
+        <a href="#features">產品特色</a>
+        <a href="#specs">規格加工</a>
+        <a href="#colors">花色展示</a>
+        <a href="#digital">Digital Quartz</a>
+        <a href="#contact">詢價聯絡</a>
+      </nav>
+      <a href="#contact" class="btn primary">立即詢價</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <span class="eyebrow">Taiwan Made Quartz Surface</span>
+          <h1>以 3D 石材視覺，<br>讓選材更直覺。</h1>
+          <p class="lead" style="margin-top:18px;">
+            LFB Quartz 提供台灣製造石英石板材，從外銷規格延伸至台灣市場，
+            適用於廚房檯面、浴室檯面、吧台、櫃體與多元空間應用。
+          </p>
+          <div class="btn-row">
+            <a href="#colors" class="btn primary">查看花色</a>
+            <a href="#contact" class="btn">索取報價</a>
+          </div>
+
+          <div class="stats">
+            <div class="stat-card">
+              <div class="stat-num">3300 × 2200</div>
+              <p class="sub">標準大板尺寸</p>
+            </div>
+            <div class="stat-card">
+              <div class="stat-num">20 / 30 mm</div>
+              <p class="sub">厚度選擇</p>
+            </div>
+            <div class="stat-card">
+              <div class="stat-num">B2B</div>
+              <p class="sub">建材、加工、設計與建設客戶</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-card">
+          <div class="hero-scene" id="heroScene"></div>
+          <div class="hero-overlay"></div>
+
+          <div class="slab-wrap">
+            <div class="slab" id="heroSlab"></div>
+          </div>
+
+          <div class="hero-info">
+            <div class="hero-info-card">
+              <h3 id="heroTitle">White Carrara</h3>
+              <p class="sub" id="heroDesc" style="margin-top:8px;">
+                經典白底細紋，適合現代廚房、中島與衛浴檯面。
+              </p>
+              <div class="meta" id="heroMeta"></div>
+            </div>
+
+            <div class="hero-info-card">
+              <div class="color-switcher" id="heroSwatches"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">About LFB Quartz</span>
+          <h2>源自外銷規格，正式服務台灣市場</h2>
+          <p class="lead">
+            LFB Quartz 專注於石英石材料供應與應用，原以外銷美國市場為主，
+            現正式導入台灣市場，提供建材行、石材加工廠、設計師、建築師與建設公司更完整的選材方案。
+          </p>
+        </div>
+
+        <div class="grid-3">
+          <div class="card">
+            <h3>台灣製造</h3>
+            <p class="sub">穩定品質與供應體系，適合長期案場合作與工程需求。</p>
+          </div>
+          <div class="card">
+            <h3>設計與功能並重</h3>
+            <p class="sub">從花色紋理到檯面應用，兼具空間美感與日常耐用性。</p>
+          </div>
+          <div class="card">
+            <h3>支援加工配合</h3>
+            <p class="sub">提供裁切、孔位、邊型與檯面加工，對應不同施工條件。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="features">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Material Advantage</span>
+          <h2>為空間而生的石英石材料選擇</h2>
+          <p class="lead">
+            從耐用性到清潔維護，LFB Quartz 兼顧設計感與日常使用需求。
+          </p>
+        </div>
+
+        <div class="grid-3">
+          <div class="card feature-card">
+            <div class="feature-icon">⬢</div>
+            <h3>高硬度</h3>
+            <p class="sub">表面堅實耐用，適合高頻率使用空間。</p>
+          </div>
+          <div class="card feature-card">
+            <div class="feature-icon">💧</div>
+            <h3>不易吸水</h3>
+            <p class="sub">降低水氣與日常滲色問題，適合廚房與衛浴區域。</p>
+          </div>
+          <div class="card feature-card">
+            <div class="feature-icon">✦</div>
+            <h3>抗污易清潔</h3>
+            <p class="sub">材質緻密，便於維持檯面與空間整潔。</p>
+          </div>
+          <div class="card feature-card">
+            <div class="feature-icon">⚙</div>
+            <h3>可加工裁切</h3>
+            <p class="sub">可依案場需求進行裁切、開孔與邊型加工。</p>
+          </div>
+          <div class="card feature-card">
+            <div class="feature-icon">▣</div>
+            <h3>多元應用</h3>
+            <p class="sub">可應用於中島、檯面、吧台、牆面、櫃體與商空空間。</p>
+          </div>
+          <div class="card feature-card">
+            <div class="feature-icon">◎</div>
+            <h3>穩定供貨</h3>
+            <p class="sub">適合與設計端、加工廠及建設案場進行中長期合作。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="specs">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Specification & Service</span>
+          <h2>標準規格 × 加工彈性，對應不同案場需求</h2>
+        </div>
+
+        <div class="grid-2">
+          <div class="card">
+            <h3>產品規格</h3>
+            <div class="spec-list" style="margin-top:18px;">
+              <div class="line-item"><span>大板尺寸</span><strong>3300 × 2200 mm</strong></div>
+              <div class="line-item"><span>厚度</span><strong>20 mm / 30 mm</strong></div>
+              <div class="line-item"><span>應用方式</span><strong>可裁切 / 可加工 / 可做檯面</strong></div>
+              <div class="line-item"><span>適用空間</span><strong>廚房 / 衛浴 / 吧台 / 商空</strong></div>
+            </div>
+          </div>
+
+          <div class="card">
+            <h3>加工服務</h3>
+            <div class="service-list" style="margin-top:18px;">
+              <div class="line-item"><span>客製裁切</span><strong>依尺寸需求評估</strong></div>
+              <div class="line-item"><span>檯面加工</span><strong>支援案場應用</strong></div>
+              <div class="line-item"><span>邊型處理</span><strong>全圓 / 半圓 / 倒角 / 疊邊 / 斜接</strong></div>
+              <div class="line-item"><span>孔位開設</span><strong>水槽 / 設備 / 配件開孔</strong></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="colors">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Color Collection</span>
+          <h2>精選花色，對應不同風格空間需求</h2>
+          <p class="lead">
+            從純淨素面到自然紋理，提供多款石英石花色，可依空間風格與使用需求快速選材。
+          </p>
+        </div>
+
+        <div class="gallery-toolbar" id="galleryFilters"></div>
+        <div class="grid-3" id="galleryGrid"></div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Application Scene</span>
+          <h2>從板材到空間，讓選材更直覺</h2>
+          <p class="lead">
+            將花色延伸到實際空間中，幫助客戶更快理解材質應用效果。
+          </p>
+        </div>
+
+        <div class="scene-grid" id="sceneGrid"></div>
+      </div>
+    </section>
+
+    <section class="section" id="digital">
+      <div class="container">
+        <div class="grid-2">
+          <div class="card">
+            <span class="eyebrow">Special Product</span>
+            <h2>DIGITAL QUARTZ｜熱昇華轉印石英石</h2>
+            <p class="lead" style="margin-top:16px;">
+              透過熱昇華轉印技術，呈現更細緻、更具層次感的紋理表現，
+              適合高端住宅、商空與特色設計案場。
+            </p>
+            <div class="meta" style="margin-top:20px;">
+              <span class="chip">紋理更細緻</span>
+              <span class="chip">可做特殊紋路</span>
+              <span class="chip">提升空間辨識度</span>
+              <span class="chip">適合設計導向空間</span>
+            </div>
+          </div>
+
+          <div class="card" style="padding:0; overflow:hidden;">
+            <div
+              style="
+                min-height: 420px;
+                background:
+                  linear-gradient(180deg, rgba(0,0,0,0.08), rgba(0,0,0,0.12)),
+                  url('https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=1400&q=80')
+                  center/cover;
+              "
+            ></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Work Flow</span>
+          <h2>從選材到詢價，流程清楚更有效率</h2>
+        </div>
+
+        <div class="process-grid">
+          <div class="process-card">
+            <div class="process-step">1</div>
+            <h3>選擇花色</h3>
+            <p class="sub">先挑選適合空間風格的花色與厚度。</p>
+          </div>
+          <div class="process-card">
+            <div class="process-step">2</div>
+            <h3>提供需求</h3>
+            <p class="sub">提交尺寸、數量與應用方式等基本資訊。</p>
+          </div>
+          <div class="process-card">
+            <div class="process-step">3</div>
+            <h3>專人確認</h3>
+            <p class="sub">依案場條件確認加工方式與材料建議。</p>
+          </div>
+          <div class="process-card">
+            <div class="process-step">4</div>
+            <h3>報價規劃</h3>
+            <p class="sub">提供對應報價、交期與後續製作資訊。</p>
+          </div>
+          <div class="process-card">
+            <div class="process-step">5</div>
+            <h3>安排出貨</h3>
+            <p class="sub">依案場節奏安排後續加工或出貨流程。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">FAQ</span>
+          <h2>常見問題</h2>
+        </div>
+
+        <div class="faq-wrap">
+          <div class="faq-item active">
+            <div class="faq-q">
+              <span>石英石適合用在哪些空間？</span>
+              <span>＋</span>
+            </div>
+            <div class="faq-a">
+              可廣泛應用於廚房檯面、浴室檯面、吧台、櫃體、商業空間與局部立面等。
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <div class="faq-q">
+              <span>是否可以依尺寸客製裁切？</span>
+              <span>＋</span>
+            </div>
+            <div class="faq-a">
+              可依案場需求評估裁切、加工與出貨方式，實際請提供尺寸與用途進一步確認。
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <div class="faq-q">
+              <span>有提供邊型加工嗎？</span>
+              <span>＋</span>
+            </div>
+            <div class="faq-a">
+              可提供全圓邊、半圓邊、倒角邊、疊邊、斜接等常見邊型，實際加工方式依需求評估。
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <div class="faq-q">
+              <span>是否可以先詢價或索取花色資訊？</span>
+              <span>＋</span>
+            </div>
+            <div class="faq-a">
+              可以，填寫下方表單後，將由專人與您聯繫，提供花色、厚度與應用建議。
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Inquiry</span>
+          <h2>立即詢價 / 索取產品資訊</h2>
+          <p class="lead">
+            歡迎留下您的花色、厚度、數量與應用方式，我們將由專人與您聯繫。
+          </p>
+        </div>
+
+        <div class="form-grid">
+          <div class="form-card">
+            <form id="inquiryForm">
+              <div class="field-grid">
+                <div class="field">
+                  <label for="name">姓名</label>
+                  <input id="name" name="name" type="text" required />
+                </div>
+                <div class="field">
+                  <label for="company">公司名稱</label>
+                  <input id="company" name="company" type="text" />
+                </div>
+                <div class="field">
+                  <label for="phone">電話</label>
+                  <input id="phone" name="phone" type="tel" required />
+                </div>
+                <div class="field">
+                  <label for="email">Email</label>
+                  <input id="email" name="email" type="email" required />
+                </div>
+                <div class="field">
+                  <label for="role">身分別</label>
+                  <select id="role" name="role">
+                    <option value="">請選擇</option>
+                    <option>建材行</option>
+                    <option>石材加工廠</option>
+                    <option>室內設計師</option>
+                    <option>建築師</option>
+                    <option>建設公司</option>
+                    <option>其他</option>
+                  </select>
+                </div>
+                <div class="field">
+                  <label for="color">有興趣花色</label>
+                  <select id="color" name="color">
+                    <option value="">請選擇</option>
+                  </select>
+                </div>
+                <div class="field">
+                  <label for="thickness">厚度</label>
+                  <select id="thickness" name="thickness">
+                    <option value="">請選擇</option>
+                    <option>20 mm</option>
+                    <option>30 mm</option>
+                  </select>
+                </div>
+                <div class="field">
+                  <label for="qty">數量</label>
+                  <input id="qty" name="qty" type="text" placeholder="例：2 片 / 120 才 / 1 案場" />
+                </div>
+                <div class="field full">
+                  <label for="application">應用空間</label>
+                  <input id="application" name="application" type="text" placeholder="例：廚房中島、浴室檯面、商空吧台" />
+                </div>
+                <div class="field full">
+                  <label for="message">需求內容</label>
+                  <textarea id="message" name="message" placeholder="請輸入尺寸、用途、工期或其他需求"></textarea>
+                </div>
+              </div>
+
+              <button class="btn primary" type="submit">送出詢問</button>
+              <p class="notice">
+                目前為前端示意版本。後續可串接 Email、Google Sheet、GA4、Meta Pixel。
+              </p>
+            </form>
+          </div>
+
+          <div class="contact-card">
+            <h3>聯絡資訊</h3>
+            <div class="contact-list" style="margin-top:18px;">
+              <div>
+                <strong>LFB Quartz</strong><br />
+                <span class="sub">石英石材料展示與詢價</span>
+              </div>
+              <div>
+                <strong>發票開立</strong><br />
+                <span class="sub">石新精材國際股份有限公司</span>
+              </div>
+              <div>
+                <strong>加工地點</strong><br />
+                <span class="sub">花蓮</span>
+              </div>
+              <div>
+                <strong>電話</strong><br />
+                <span class="sub">03-8225303</span>
+              </div>
+              <div>
+                <strong>Email</strong><br />
+                <span class="sub">service@example.com</span>
+              </div>
+            </div>
+
+            <div class="btn-row">
+              <a href="tel:038225303" class="btn">撥打電話</a>
+              <a href="mailto:service@example.com" class="btn">寄送 Email</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      © 2026 LFB Quartz / 石新精材國際股份有限公司. All rights reserved.
+    </div>
+  </footer>
+
+  <div class="lightbox" id="lightbox">
+    <button class="lightbox-close" id="lightboxClose" aria-label="關閉">×</button>
+    <img id="lightboxImg" src="" alt="花色放大圖" />
+  </div>
+
+  <script>
+    const products = [
+      {
+        id: "white-carrara",
+        name: "White Carrara",
+        category: "白色系",
+        style: "細紋",
+        desc: "經典白底細紋，適合現代廚房、中島與衛浴檯面。",
+        slabImage: "https://images.unsplash.com/photo-1618221710640-9df2e3f5228e?auto=format&fit=crop&w=1000&q=80",
+        sceneImage: "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=1400&q=80",
+        detailImage: "https://images.unsplash.com/photo-1615873968403-89e068629265?auto=format&fit=crop&w=1200&q=80",
+        tags: ["20 / 30 mm", "Kitchen", "Bathroom"]
+      },
+      {
+        id: "pure-white",
+        name: "Pure White",
+        category: "白色系",
+        style: "素面",
+        desc: "乾淨俐落的純白風格，適合極簡住宅與現代商空。",
+        slabImage: "https://images.unsplash.com/photo-1616594039964-8f2bdb5c639a?auto=format&fit=crop&w=1000&q=80",
+        sceneImage: "https://images.unsplash.com/photo-1484154218962-a197022b5858?auto=format&fit=crop&w=1400&q=80",
+        detailImage: "https://images.unsplash.com/photo-1560185007-c5ca9d2c014d?auto=format&fit=crop&w=1200&q=80",
+        tags: ["20 / 30 mm", "Minimal", "Countertop"]
+      },
+      {
+        id: "calacatta-white",
+        name: "Calacatta White",
+        category: "白色系",
+        style: "大理石紋",
+        desc: "大面積流動紋理，帶出高端住宅與展示空間質感。",
+        slabImage: "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1000&q=80",
+        sceneImage: "https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1400&q=80",
+        detailImage: "https://images.unsplash.com/photo-1600566753151-384129cf4e3e?auto=format&fit=crop&w=1200&q=80",
+        tags: ["30 mm", "Luxury", "Island"]
+      },
+      {
+        id: "silver-cloud",
+        name: "Silver Cloud",
+        category: "灰色系",
+        style: "細紋",
+        desc: "低調灰階紋理，適合商業空間、吧台與現代住宅。",
+        slabImage: "https://images.unsplash.com/photo-1616137466211-f939a420be84?auto=format&fit=crop&w=1000&q=80",
+        sceneImage: "https://images.unsplash.com/photo-1600585154526-990dced4db0d?auto=format&fit=crop&w=1400&q=80",
+        detailImage: "https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=1200&q=80",
+        tags: ["20 mm", "Commercial", "Bar Top"]
+      },
+      {
+        id: "warm-beige",
+        name: "Warm Beige",
+        category: "暖米色",
+        style: "素面",
+        desc: "溫潤中性色調，適合住宅、展示櫃與溫暖空間氛圍。",
+        slabImage: "https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=1000&q=80",
+        sceneImage: "https://images.unsplash.com/photo-1494526585095-c41746248156?auto=format&fit=crop&w=1400&q=80",
+        detailImage: "https://images.unsplash.com/photo-1505693416388-ac5ce068629265?auto=format&fit=crop&w=1200&q=80",
+        tags: ["20 / 30 mm", "Residential", "Cabinet"]
+      },
+      {
+        id: "graphite-stone",
+        name: "Graphite Stone",
+        category: "深色系",
+        style: "霧面紋理",
+        desc: "深色石感表現，適合精品商空、吧台與高對比設計。",
+        slabImage: "https://images.unsplash.com/photo-1600210492493-0946911123ea?auto=format&fit=crop&w=1000&q=80",
+        sceneImage: "https://images.unsplash.com/photo-1600607687644-c7f34ca4ff2f?auto=format&fit=crop&w=1400&q=80",
+        detailImage: "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=1200&q=80",
+        tags: ["30 mm", "Dark Tone", "Commercial"]
+      }
+    ];
+
+    const sceneTemplates = [
+      {
+        name: "Kitchen",
+        image: "https://images.unsplash.com/photo-1484154218962-a197022b5858?auto=format&fit=crop&w=1200&q=80"
+      },
+      {
+        name: "Bathroom",
+        image: "https://images.unsplash.com/photo-1620626011761-996317b8d101?auto=format&fit=crop&w=1200&q=80"
+      },
+      {
+        name: "Island Bar",
+        image: "https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1200&q=80"
+      },
+      {
+        name: "Commercial",
+        image: "https://images.unsplash.com/photo-1600585154526-990dced4db0d?auto=format&fit=crop&w=1200&q=80"
+      }
+    ];
+
+    let currentProduct = products[0];
+    let currentFilter = "全部";
+
+    const heroScene = document.getElementById("heroScene");
+    const heroSlab = document.getElementById("heroSlab");
+    const heroTitle = document.getElementById("heroTitle");
+    const heroDesc = document.getElementById("heroDesc");
+    const heroMeta = document.getElementById("heroMeta");
+    const heroSwatches = document.getElementById("heroSwatches");
+    const galleryGrid = document.getElementById("galleryGrid");
+    const galleryFilters = document.getElementById("galleryFilters");
+    const sceneGrid = document.getElementById("sceneGrid");
+    const colorSelect = document.getElementById("color");
+
+    function setHero(product) {
+      currentProduct = product;
+      heroScene.style.backgroundImage = `url('${product.sceneImage}')`;
+      heroSlab.style.backgroundImage = `url('${product.slabImage}')`;
+      heroTitle.textContent = product.name;
+      heroDesc.textContent = product.desc;
+
+      heroMeta.innerHTML = "";
+      const metaItems = [product.category, product.style, ...product.tags];
+      metaItems.forEach((item) => {
+        const chip = document.createElement("span");
+        chip.className = "chip";
+        chip.textContent = item;
+        heroMeta.appendChild(chip);
+      });
+
+      [...document.querySelectorAll(".swatch")].forEach((btn) => {
+        btn.classList.toggle("active", btn.dataset.id === product.id);
+      });
+    }
+
+    function buildHeroSwatches() {
+      heroSwatches.innerHTML = "";
+      products.slice(0, 6).forEach((product) => {
+        const btn = document.createElement("button");
+        btn.className = "swatch";
+        btn.dataset.id = product.id;
+        btn.style.backgroundImage = `url('${product.slabImage}')`;
+        btn.setAttribute("aria-label", product.name);
+        btn.addEventListener("click", () => setHero(product));
+        heroSwatches.appendChild(btn);
+      });
+    }
+
+    function buildFilters() {
+      const categories = ["全部", ...new Set(products.map((p) => p.category))];
+      galleryFilters.innerHTML = "";
+
+      categories.forEach((category) => {
+        const btn = document.createElement("button");
+        btn.className = `filter-btn ${category === currentFilter ? "active" : ""}`;
+        btn.textContent = category;
+        btn.addEventListener("click", () => {
+          currentFilter = category;
+          buildFilters();
+          renderGallery();
+        });
+        galleryFilters.appendChild(btn);
+      });
+    }
+
+    function renderGallery() {
+      const filtered = currentFilter === "全部"
+        ? products
+        : products.filter((p) => p.category === currentFilter);
+
+      galleryGrid.innerHTML = "";
+
+      filtered.forEach((product) => {
+        const card = document.createElement("div");
+        card.className = "gallery-card";
+
+        card.innerHTML = `
+          <div class="gallery-thumb" style="background-image:url('${product.slabImage}')" data-lightbox="${product.detailImage}"></div>
+          <div class="gallery-body">
+            <h3>${product.name}</h3>
+            <p class="sub">${product.desc}</p>
+            <div class="meta" style="margin-top:14px;">
+              <span class="chip">${product.category}</span>
+              <span class="chip">${product.style}</span>
+            </div>
+            <div class="gallery-actions">
+              <button class="mini-btn" data-view="${product.id}">套用主視覺</button>
+              <button class="mini-btn" data-inquiry="${product.name}">我要詢價</button>
+              <button class="mini-btn" data-lightbox="${product.detailImage}">放大查看</button>
+            </div>
+          </div>
+        `;
+
+        galleryGrid.appendChild(card);
+      });
+
+      galleryGrid.querySelectorAll("[data-view]").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          const product = products.find((p) => p.id === btn.dataset.view);
+          if (product) {
+            setHero(product);
+            window.scrollTo({
+              top: document.querySelector(".hero").offsetTop - 60,
+              behavior: "smooth"
+            });
+          }
+        });
+      });
+
+      galleryGrid.querySelectorAll("[data-inquiry]").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          colorSelect.value = btn.dataset.inquiry;
+          document.getElementById("contact").scrollIntoView({ behavior: "smooth" });
+        });
+      });
+
+      galleryGrid.querySelectorAll("[data-lightbox]").forEach((btn) => {
+        btn.addEventListener("click", () => openLightbox(btn.dataset.lightbox));
+      });
+    }
+
+    function renderScenes() {
+      sceneGrid.innerHTML = "";
+
+      sceneTemplates.forEach((scene) => {
+        const card = document.createElement("div");
+        card.className = "scene-card";
+        card.innerHTML = `
+          <div class="scene-bg" style="background-image:url('${scene.image}')"></div>
+          <div class="scene-label">${scene.name}</div>
+        `;
+        sceneGrid.appendChild(card);
+      });
+    }
+
+    function fillColorOptions() {
+      products.forEach((product) => {
+        const option = document.createElement("option");
+        option.value = product.name;
+        option.textContent = product.name;
+        colorSelect.appendChild(option);
+      });
+    }
+
+    document.querySelectorAll(".faq-q").forEach((item) => {
+      item.addEventListener("click", () => {
+        const parent = item.parentElement;
+        parent.classList.toggle("active");
+      });
+    });
+
+    const lightbox = document.getElementById("lightbox");
+    const lightboxImg = document.getElementById("lightboxImg");
+    const lightboxClose = document.getElementById("lightboxClose");
+
+    function openLightbox(src) {
+      lightboxImg.src = src;
+      lightbox.classList.add("active");
+    }
+
+    function closeLightbox() {
+      lightbox.classList.remove("active");
+      lightboxImg.src = "";
+    }
+
+    lightboxClose.addEventListener("click", closeLightbox);
+    lightbox.addEventListener("click", (e) => {
+      if (e.target === lightbox) closeLightbox();
+    });
+
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape") closeLightbox();
+    });
+
+    document.getElementById("inquiryForm").addEventListener("submit", (e) => {
+      e.preventDefault();
+
+      const formData = new FormData(e.target);
+      const payload = Object.fromEntries(formData.entries());
+
+      console.log("表單資料：", payload);
+      alert("已送出詢問（目前為前端示意版，請再串接 Email 或 Google Sheet）");
+      e.target.reset();
+    });
+
+    buildHeroSwatches();
+    buildFilters();
+    renderGallery();
+    renderScenes();
+    fillColorOptions();
+    setHero(products[0]);
+  </script>
+</body>
+</html>
